@@ -1,33 +1,33 @@
 # Solana Ecosystem Report
 
-_Generated 2026-12-31 21:46 UTC â€” auto-regenerated hourly by GitHub Actions. Interactive companion: `index.html` (live client-side)._
+_Generated 2027-01-01 02:26 UTC â€” auto-regenerated hourly by GitHub Actions. Interactive companion: `index.html` (live client-side)._
 
 ## Network Performance
 
-- **TPS (60-min sample):** 2,784
-- **Slot:** 488,348,472
-- **Block height:** 466,347,052
+- **TPS (60-min sample):** 2,057
+- **Slot:** 488,426,132
+- **Block height:** 466,424,688
 - **Epoch:** 1130
-- **Epoch progress:** 43.63%
-- **Avg slot time:** 217 ms
+- **Epoch progress:** 61.60%
+- **Avg slot time:** 216 ms
 - **Source:** Solana JSON-RPC (`getEpochInfo`, `getRecentPerformanceSamples`)
 
 
 ## Validator Status
 
-- **Active validators:** 637
-- **Delinquent:** 56
+- **Active validators:** 635
+- **Delinquent:** 58
 - **Total stake:** 416,529,036 SOL
-- **Delinquent stake:** 142,854 SOL (0.03%)
+- **Delinquent stake:** 317,940 SOL (0.08%)
 - **Top 5 by stake:** CcaHc2L43Zâ€¦, he1iusunGwâ€¦, 3N7s9zXMZ4â€¦, 51JBzSTU5râ€¦, 8GbwASqdpwâ€¦
 - **Source:** `getVoteAccounts`
 
 
 ## Economic Indicators
 
-- **SOL price:** $59.99 (+1.00% / 24h)
-- **Chain TVL:** $4.08 B
-- **Stablecoin supply:** $12.35 B
+- **SOL price:** $59.73 (-2.43% / 24h)
+- **Chain TVL:** $4.09 B
+- **Stablecoin supply:** $12.31 B
 - **Sources:** CoinGecko simple/price Â· DeFiLlama `/v2/chains` Â· DeFiLlama stablecoins
 
 
